@@ -19,32 +19,33 @@ Being familiar with modern computational tools and techniques will give you an e
 
 Our class will be centered around a cloud-based piece of technology: 
  1. [GitHub](https://github.com), a central hub for sharing code that has become standard in the open-source community. 
-
- - **Task 1:** Use your Chapman email to create a GitHub account, if you don't already have one linked to your Chapman email. Use your full, real name when making the accounts so that you can be easily found. The instructor should have invited you to the course GitHub Organization using your student email, so look for the invite emails to accelerate account creation.
+    
+    - **Task 1:** Use your Chapman email to create a GitHub account, if you don't already have one linked to your Chapman email. Use your full, real name when making the accounts so that you can be easily found. The instructor should have invited you to the course GitHub Organization using your student email, so look for the invite emails to accelerate account creation.
  
-Our class will also teach you how to use your own personal computer as a scientific workstation. To do this, you will need to set up two more pieces of software on your personal computer:
+    Our class will also teach you how to use your own personal computer as a scientific workstation. To do this, you will need to set up two more pieces of software on your personal computer:
  1. [Git](https://git-scm.com/download), a distributed change control for managing code and sharing it with other programmers.
-
- - **Task 2:** Go to the Git site linked above and download the Git installer (for Windows or Mac - it's likely already installed if you are using Linux). Run the installation and follow the instructions. If it asks, be sure to enable git integration with your file browser.
+    
+    - **Task 2:** Go to the Git site linked above and download the Git installer (for Windows or Mac - it's likely already installed if you are using Linux). Run the installation and follow the instructions. If it asks, be sure to enable git integration with your file browser.
  
  1. [Python](https://www.python.org), a flexible programming language that has gained considerable market share in the scientific computation community. We will be using the package management system [uv](https://github.com/astral-sh/uv) to install python together a variety of useful scientific and data-processing packages into managed virtual environments. 
+    
+    - **Task 3:** Go to the [`uv` installation guide site](https://docs.astral.sh/uv/getting-started-installation) and follow the instructions in the "Standalone installer" section for your operating system. 
 
-- **Task 3:** Go to the [`uv` installation guide site](https://docs.astral.sh/uv/getting-started-installation) and follow the instructions in the "Standalone installer" section for your operating system. 
+    You will need to open a **Terminal** to run the indicated command to install `uv`. On a Mac you can find the bash terminal under Applications/Utilities/Terminal. In Linux you have your choice of terminal applications running bash. In Windows, a bash terminal is included with Git for Windows - you can open it from the Start menu under Git/Git Bash or from Windows Explorer by right clicking inside a folder and selecting "Git Bash Here". Remember how you open a Terminal, because you will be using it frequently in this course.
 
-You will need to open a **Terminal** to run the indicated command to install `uv`. On a Mac you can find the bash terminal under Applications/Utilities/Terminal. In Linux you have your choice of terminal applications running bash. In Windows, a bash terminal is included with Git for Windows - you can open it from the Start menu under Git/Git Bash or from Windows Explorer by right clicking inside a folder and selecting "Git Bash Here". Remember how you open a Terminal, because you will be using it frequently in this course.
-
-On Git for Windows, the terminal prompt should look something like this:
-
-```
-username@COMPUTER MINGW64 ~
- 
-$  
-```
-On Mac or Linux the terminal prompt more likely looks like this:
-```
-username@COMPUTER ~$
-```
-As a quick orientation, the `~` symbol means "home directory" and indicates where you currently are in the file system. The `$` symbol is the "bash prompt" and indicates that you are able to type a command to run, then hit enter to run it. In your free time, make sure to browse the many resources for learning the bash shell that are listed in the README of this `info` repository. For a quick introduction, see also the [Linux/Bash Overview Slides](http://slides.com/profdressel/linux-bash-overview). 
+    On Git for Windows, the terminal prompt should look something like this:
+    
+    ```
+    username@COMPUTER MINGW64 ~
+     
+    $  
+    ```
+    On Mac or Linux the terminal prompt more likely looks like this:
+    ```
+    username@COMPUTER ~$
+    ```
+    
+    As a quick orientation, the `~` symbol means "home directory" and indicates where you currently are in the file system. The `$` symbol is the "bash prompt" and indicates that you are able to type a command to run, then hit enter to run it. In your free time, make sure to browse the many resources for learning the bash shell that are listed in the README of this `info` repository. For a quick introduction, see also the [Linux/Bash Overview Slides](http://slides.com/profdressel/linux-bash-overview). 
 
 ## Setting up a Secure Shell (SSH) Connection to GitHub
 
